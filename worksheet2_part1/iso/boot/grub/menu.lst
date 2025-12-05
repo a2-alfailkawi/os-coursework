@@ -1,0 +1,23 @@
+cat > iso/boot/grub/menu.lst << 'EOF'
+default=0
+timeout=0
+
+title os
+kernel /boot/kernel.elf
+EOF
+```
+
+---
+
+## Your Complete File Structure Should Look Like:
+```
+worksheet2_part1/
+├── source/
+│   ├── loader.asm       ← You already have this!
+│   └── link.ld          ← Create this
+├── iso/
+│   └── boot/
+│       └── grub/
+│           └── menu.lst  ← Create this
+├── drivers/             ← Empty for now
+└── Makefile             ← Create this
